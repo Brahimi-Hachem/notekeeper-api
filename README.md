@@ -5,6 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-supported-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 
 NoteKeeper API is the backend service for the NoteKeeper application. It exposes a REST API for user registration, authentication, and user-scoped note management.
@@ -890,9 +891,7 @@ Please keep changes focused and include tests for behavior that you modify.
 
 # License
 
-No license has currently been declared for this repository.
-
-Until a license is added, treat the source code as **all rights reserved**.
+MIT. See [LICENSE](LICENSE).
 
 ---
 
